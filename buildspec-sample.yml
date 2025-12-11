@@ -18,6 +18,7 @@ phases:
       - echo Entered the pre_build phase...
   build:
     commands:
+      - echo Entered the pre_build phase...
       - ls -altr
       - printenv
       - echo $INSTANCE_TYPE
